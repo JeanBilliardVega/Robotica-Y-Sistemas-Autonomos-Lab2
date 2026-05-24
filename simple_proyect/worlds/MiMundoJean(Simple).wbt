@@ -1,0 +1,45 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Wall.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.4110157156409188 -0.152063574070851 0.8988563572323345 3.5954353679543334
+  position 4.896586069835977 2.1533480525716344 5.173430493270331
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 2 2
+}
+Wall {
+  translation 0.57984 -0.57984 0
+  rotation 0 0 1 -0.785395307179586
+}
+Wall {
+  translation -0.463226 -0.693781 0
+  rotation 0 0 -1 -0.523595307179586
+  name "wall(1)"
+}
+Wall {
+  translation -0.275471 0.72103 0
+  rotation 0 0 1 -1.5707953071795862
+  name "wall(2)"
+}
+DEF MI_ROBOT E-puck {
+  hidden position_0_0 359.60306754953245
+  hidden position_0_1 256.71975881254906
+  hidden rotation_1 0 -1 0 4.821680266883561
+  hidden rotation_2 0 1 0 5.392346525365601
+  translation 0 0 -3.43113e-05
+  rotation 0.0024045602776200836 0.0008386922809622431 0.9999967573373073 -2.8334313300760714
+  controller "Jean_controller"
+  supervisor TRUE
+}
